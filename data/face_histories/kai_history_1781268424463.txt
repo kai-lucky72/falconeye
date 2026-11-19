@@ -1,0 +1,212 @@
+================================================================================
+Face Locking Session History
+================================================================================
+Face Name: KAI
+Session Start: 2026-06-12 14:47:04.463
+File: kai_history_1781268424463.txt
+================================================================================
+Format: [HH:MM:SS.mmm] ACTION_TYPE | description | confidence | value
+================================================================================
+
+[00:00:00.001] STATUS                | Target face selected: Kai
+[00:00:02.060] STATUS                | Lock ACQUIRED for Kai (confidence=0.718)
+[00:00:09.503] MOVE_LEFT       | Head movement left (45.6px)                        | conf=0.95 | val=45.5582
+[00:00:21.467] SMILE           | Smile/laugh detected (mouth height ratio: 1.92)    | conf=0.90 | val=1.9234
+[00:00:21.467] MOVE_RIGHT      | Head movement right (198.0px)                      | conf=0.95 | val=197.9984
+[00:00:27.582] MOVE_LEFT       | Head movement left (102.2px)                       | conf=0.95 | val=102.2493
+[00:00:32.907] SMILE           | Smile/laugh detected (mouth height ratio: 3.77)    | conf=0.90 | val=3.7696
+[00:00:33.788] SMILE           | Smile/laugh detected (mouth height ratio: 5.70)    | conf=0.90 | val=5.7050
+[00:00:34.615] SMILE           | Smile/laugh detected (mouth height ratio: 1.50)    | conf=0.90 | val=1.4996
+[00:00:35.446] SMILE           | Smile/laugh detected (mouth height ratio: 1.39)    | conf=0.90 | val=1.3867
+[00:00:36.450] SMILE           | Smile/laugh detected (mouth height ratio: 1.11)    | conf=0.74 | val=1.1111
+[00:00:39.271] SMILE           | Smile/laugh detected (mouth height ratio: 1.08)    | conf=0.55 | val=1.0824
+[00:00:40.236] SMILE           | Smile/laugh detected (mouth height ratio: 1.25)    | conf=0.90 | val=1.2474
+[00:00:40.979] MOVE_LEFT       | Head movement left (8.3px)                         | conf=0.42 | val=8.3356
+[00:00:52.063] SMILE           | Smile/laugh detected (mouth height ratio: 17.84)   | conf=0.90 | val=17.8399
+[00:00:52.063] MOVE_LEFT       | Head movement left (79.2px)                        | conf=0.95 | val=79.2269
+[00:00:52.830] SMILE           | Smile/laugh detected (mouth height ratio: 1.23)    | conf=0.90 | val=1.2283
+[00:00:53.584] SMILE           | Smile/laugh detected (mouth height ratio: 1.13)    | conf=0.88 | val=1.1326
+[00:00:54.332] SMILE           | Smile/laugh detected (mouth height ratio: 1.16)    | conf=0.90 | val=1.1574
+[00:00:59.063] SMILE           | Smile/laugh detected (mouth height ratio: 1.08)    | conf=0.56 | val=1.0842
+[00:00:59.063] MOVE_LEFT       | Head movement left (30.7px)                        | conf=0.95 | val=30.6595
+[00:01:02.097] MOVE_RIGHT      | Head movement right (12.7px)                       | conf=0.64 | val=12.7307
+[00:01:07.630] MOVE_RIGHT      | Head movement right (113.3px)                      | conf=0.95 | val=113.3307
+[00:01:08.576] SMILE           | Smile/laugh detected (mouth height ratio: 1.43)    | conf=0.90 | val=1.4295
+[00:01:09.672] SMILE           | Smile/laugh detected (mouth height ratio: 1.29)    | conf=0.90 | val=1.2876
+[00:01:10.578] SMILE           | Smile/laugh detected (mouth height ratio: 1.18)    | conf=0.90 | val=1.1780
+[00:01:14.040] SMILE           | Smile/laugh detected (mouth height ratio: 1.17)    | conf=0.90 | val=1.1747
+[00:01:14.040] MOVE_RIGHT      | Head movement right (21.6px)                       | conf=0.95 | val=21.6273
+[00:01:17.293] SMILE           | Smile/laugh detected (mouth height ratio: 1.09)    | conf=0.62 | val=1.0936
+[00:01:18.136] SMILE           | Smile/laugh detected (mouth height ratio: 1.12)    | conf=0.80 | val=1.1195
+[00:01:27.738] SMILE           | Smile/laugh detected (mouth height ratio: 1.21)    | conf=0.90 | val=1.2147
+[00:01:31.226] MOVE_RIGHT      | Head movement right (11.6px)                       | conf=0.58 | val=11.5557
+[00:01:31.226] FACE_CLOSER     | Face moved closer to camera (scale ratio: 1.15)    | conf=0.85 | val=1.1458
+[00:01:38.096] SMILE           | Smile/laugh detected (mouth height ratio: 150.07)  | conf=0.90 | val=150.0661
+[00:01:40.228] SMILE           | Smile/laugh detected (mouth height ratio: 2.09)    | conf=0.90 | val=2.0857
+[00:01:40.228] MOVE_RIGHT      | Head movement right (9.9px)                        | conf=0.50 | val=9.9428
+[00:01:44.234] STATUS                | Lock RE-ACQUIRED for Kai
+[00:01:44.336] MOVE_LEFT       | Head movement left (38.1px)                        | conf=0.95 | val=38.1233
+[00:02:42.496] STATUS                | Lock RE-ACQUIRED for Kai
+[00:02:42.676] MOVE_LEFT       | Head movement left (17.9px)                        | conf=0.89 | val=17.8835
+[00:02:49.508] SMILE           | Smile/laugh detected (mouth height ratio: 4.22)    | conf=0.90 | val=4.2158
+[00:02:55.102] MOVE_LEFT       | Head movement left (9.7px)                         | conf=0.48 | val=9.6731
+[00:02:56.969] SMILE           | Smile/laugh detected (mouth height ratio: 3.46)    | conf=0.90 | val=3.4637
+[00:02:58.053] SMILE           | Smile/laugh detected (mouth height ratio: 1.09)    | conf=0.59 | val=1.0878
+[00:02:59.017] SMILE           | Smile/laugh detected (mouth height ratio: 1.32)    | conf=0.90 | val=1.3212
+[00:03:01.856] SMILE           | Smile/laugh detected (mouth height ratio: 239.58)  | conf=0.90 | val=239.5773
+[00:03:34.956] STATUS                | Lock RE-ACQUIRED for Kai
+[00:03:35.036] SMILE           | Smile/laugh detected (mouth height ratio: 15.37)   | conf=0.90 | val=15.3723
+[00:03:35.036] MOVE_LEFT       | Head movement left (83.0px)                        | conf=0.95 | val=83.0453
+[00:03:37.062] MOVE_LEFT       | Head movement left (30.7px)                        | conf=0.95 | val=30.7499
+[00:03:54.065] STATUS                | Lock RE-ACQUIRED for Kai
+[00:03:54.122] MOVE_RIGHT      | Head movement right (143.7px)                      | conf=0.95 | val=143.7198
+[00:03:54.122] FACE_FARTHER    | Face moved farther from camera (scale ratio: 0.73) | conf=0.85 | val=1.3789
+[00:04:00.539] STATUS                | Lock RE-ACQUIRED for Kai
+[00:04:00.585] SMILE           | Smile/laugh detected (mouth height ratio: 37.18)   | conf=0.90 | val=37.1781
+[00:04:00.585] MOVE_LEFT       | Head movement left (62.1px)                        | conf=0.95 | val=62.1036
+[00:04:10.130] SMILE           | Smile/laugh detected (mouth height ratio: 1.36)    | conf=0.90 | val=1.3568
+[00:04:10.995] SMILE           | Smile/laugh detected (mouth height ratio: 1.29)    | conf=0.90 | val=1.2900
+[00:04:16.715] SMILE           | Smile/laugh detected (mouth height ratio: 2.57)    | conf=0.90 | val=2.5702
+[00:04:16.715] MOVE_LEFT       | Head movement left (63.7px)                        | conf=0.95 | val=63.7020
+[00:04:19.800] MOVE_RIGHT      | Head movement right (8.5px)                        | conf=0.43 | val=8.5275
+[00:04:25.340] MOVE_RIGHT      | Head movement right (9.6px)                        | conf=0.48 | val=9.6470
+[00:04:26.710] MOVE_RIGHT      | Head movement right (8.7px)                        | conf=0.43 | val=8.6802
+[00:05:37.644] STATUS                | Lock RE-ACQUIRED for Kai
+[00:05:43.250] SMILE           | Smile/laugh detected (mouth height ratio: 1.34)    | conf=0.90 | val=1.3419
+[00:05:47.073] SMILE           | Smile/laugh detected (mouth height ratio: 1.24)    | conf=0.90 | val=1.2381
+[00:05:55.007] MOVE_LEFT       | Head movement left (75.7px)                        | conf=0.95 | val=75.7000
+[00:05:57.791] MOVE_RIGHT      | Head movement right (31.4px)                       | conf=0.95 | val=31.4167
+[00:06:01.303] MOVE_RIGHT      | Head movement right (43.0px)                       | conf=0.95 | val=43.0126
+[00:06:03.799] SMILE           | Smile/laugh detected (mouth height ratio: 289.23)  | conf=0.90 | val=289.2340
+[00:06:04.592] SMILE           | Smile/laugh detected (mouth height ratio: 1.23)    | conf=0.90 | val=1.2325
+[00:06:05.331] SMILE           | Smile/laugh detected (mouth height ratio: 3.42)    | conf=0.90 | val=3.4174
+[00:06:06.139] SMILE           | Smile/laugh detected (mouth height ratio: 1.67)    | conf=0.90 | val=1.6733
+[00:06:06.975] SMILE           | Smile/laugh detected (mouth height ratio: 1.24)    | conf=0.90 | val=1.2369
+[00:06:12.722] SMILE           | Smile/laugh detected (mouth height ratio: 1.30)    | conf=0.90 | val=1.2997
+[00:06:12.722] MOVE_LEFT       | Head movement left (67.2px)                        | conf=0.95 | val=67.2229
+[00:06:16.065] STATUS                | Lock RE-ACQUIRED for Kai
+[00:06:16.126] FACE_CLOSER     | Face moved closer to camera (scale ratio: 1.24)    | conf=0.85 | val=1.2408
+[00:06:26.114] STATUS                | Lock RE-ACQUIRED for Kai
+[00:06:26.171] SMILE           | Smile/laugh detected (mouth height ratio: 1.25)    | conf=0.90 | val=1.2543
+[00:06:26.171] MOVE_RIGHT      | Head movement right (223.5px)                      | conf=0.95 | val=223.5260
+[00:06:26.171] FACE_CLOSER     | Face moved closer to camera (scale ratio: 1.17)    | conf=0.85 | val=1.1663
+[00:06:27.816] SMILE           | Smile/laugh detected (mouth height ratio: 1.41)    | conf=0.90 | val=1.4077
+[00:06:27.816] MOVE_LEFT       | Head movement left (8.9px)                         | conf=0.44 | val=8.8625
+[00:06:32.320] MOVE_RIGHT      | Head movement right (48.1px)                       | conf=0.95 | val=48.0913
+[00:06:32.320] FACE_FARTHER    | Face moved farther from camera (scale ratio: 0.87) | conf=0.85 | val=1.1537
+[00:06:33.262] SMILE           | Smile/laugh detected (mouth height ratio: 1.49)    | conf=0.90 | val=1.4883
+[00:06:34.133] SMILE           | Smile/laugh detected (mouth height ratio: 1.42)    | conf=0.90 | val=1.4150
+[00:06:34.978] SMILE           | Smile/laugh detected (mouth height ratio: 1.26)    | conf=0.90 | val=1.2552
+[00:06:37.305] SMILE           | Smile/laugh detected (mouth height ratio: 3.21)    | conf=0.90 | val=3.2127
+[00:06:37.305] MOVE_LEFT       | Head movement left (29.7px)                        | conf=0.95 | val=29.6515
+[00:06:38.216] MOVE_RIGHT      | Head movement right (11.2px)                       | conf=0.56 | val=11.2106
+[00:06:41.110] MOVE_RIGHT      | Head movement right (31.7px)                       | conf=0.95 | val=31.7189
+[00:06:44.813] SMILE           | Smile/laugh detected (mouth height ratio: 1.37)    | conf=0.90 | val=1.3728
+[00:06:51.550] SMILE           | Smile/laugh detected (mouth height ratio: 3.42)    | conf=0.90 | val=3.4189
+[00:06:51.550] MOVE_LEFT       | Head movement left (128.5px)                       | conf=0.95 | val=128.4551
+[00:07:09.645] STATUS                | Lock RE-ACQUIRED for Kai
+[00:07:09.682] MOVE_LEFT       | Head movement left (52.2px)                        | conf=0.95 | val=52.1986
+[00:07:09.682] FACE_FARTHER    | Face moved farther from camera (scale ratio: 0.84) | conf=0.85 | val=1.1861
+[00:07:10.144] SMILE           | Smile/laugh detected (mouth height ratio: 1.29)    | conf=0.90 | val=1.2876
+[00:07:14.290] SMILE           | Smile/laugh detected (mouth height ratio: 2.10)    | conf=0.90 | val=2.1042
+[00:07:16.054] SMILE           | Smile/laugh detected (mouth height ratio: 4.71)    | conf=0.90 | val=4.7063
+[00:07:17.274] SMILE           | Smile/laugh detected (mouth height ratio: 1.33)    | conf=0.90 | val=1.3287
+[00:07:31.000] SMILE           | Smile/laugh detected (mouth height ratio: 4.00)    | conf=0.90 | val=3.9967
+[00:07:33.695] SMILE           | Smile/laugh detected (mouth height ratio: 1.32)    | conf=0.90 | val=1.3158
+[00:07:39.444] SMILE           | Smile/laugh detected (mouth height ratio: 1.67)    | conf=0.90 | val=1.6735
+[00:07:39.444] MOVE_RIGHT      | Head movement right (16.9px)                       | conf=0.84 | val=16.8551
+[00:07:41.584] SMILE           | Smile/laugh detected (mouth height ratio: 1.11)    | conf=0.70 | val=1.1053
+[00:07:48.898] STATUS                | Lock RE-ACQUIRED for Kai
+[00:07:48.971] MOVE_LEFT       | Head movement left (13.3px)                        | conf=0.67 | val=13.3409
+[00:07:54.746] SMILE           | Smile/laugh detected (mouth height ratio: 1.57)    | conf=0.90 | val=1.5684
+[00:07:59.499] STATUS                | Lock RE-ACQUIRED for Kai
+[00:07:59.582] SMILE           | Smile/laugh detected (mouth height ratio: 6.49)    | conf=0.90 | val=6.4869
+[00:07:59.582] MOVE_LEFT       | Head movement left (139.0px)                       | conf=0.95 | val=138.9559
+[00:08:03.733] SMILE           | Smile/laugh detected (mouth height ratio: 1.23)    | conf=0.90 | val=1.2258
+[00:08:04.758] SMILE           | Smile/laugh detected (mouth height ratio: 1.31)    | conf=0.90 | val=1.3064
+[00:08:08.237] MOVE_RIGHT      | Head movement right (12.6px)                       | conf=0.63 | val=12.6326
+[00:08:10.719] MOVE_RIGHT      | Head movement right (20.0px)                       | conf=0.95 | val=19.9855
+[00:08:49.430] STATUS                | Lock RE-ACQUIRED for Kai
+[00:08:49.507] SMILE           | Smile/laugh detected (mouth height ratio: 3.04)    | conf=0.90 | val=3.0363
+[00:08:49.507] MOVE_RIGHT      | Head movement right (16.4px)                       | conf=0.82 | val=16.3770
+[00:08:55.383] MOVE_RIGHT      | Head movement right (95.9px)                       | conf=0.95 | val=95.8917
+[00:08:59.979] STATUS                | Lock RE-ACQUIRED for Kai
+[00:09:00.034] MOVE_RIGHT      | Head movement right (42.8px)                       | conf=0.95 | val=42.7948
+[00:09:00.957] SMILE           | Smile/laugh detected (mouth height ratio: 1.12)    | conf=0.77 | val=1.1154
+[00:09:00.957] MOVE_LEFT       | Head movement left (11.9px)                        | conf=0.59 | val=11.8831
+[00:09:01.889] MOVE_LEFT       | Head movement left (8.5px)                         | conf=0.43 | val=8.5290
+[00:09:14.173] MOVE_RIGHT      | Head movement right (16.5px)                       | conf=0.83 | val=16.5015
+[00:09:14.173] FACE_FARTHER    | Face moved farther from camera (scale ratio: 0.87) | conf=0.85 | val=1.1537
+[00:09:16.189] SMILE           | Smile/laugh detected (mouth height ratio: 1.56)    | conf=0.90 | val=1.5575
+[00:09:18.462] SMILE           | Smile/laugh detected (mouth height ratio: 1.27)    | conf=0.90 | val=1.2685
+[00:09:20.468] SMILE           | Smile/laugh detected (mouth height ratio: 1.33)    | conf=0.90 | val=1.3326
+[00:09:25.468] SMILE           | Smile/laugh detected (mouth height ratio: 1.47)    | conf=0.90 | val=1.4747
+[00:09:27.455] SMILE           | Smile/laugh detected (mouth height ratio: 1.17)    | conf=0.90 | val=1.1747
+[00:09:30.645] SMILE           | Smile/laugh detected (mouth height ratio: 1.15)    | conf=0.90 | val=1.1543
+[00:09:30.645] MOVE_RIGHT      | Head movement right (12.5px)                       | conf=0.63 | val=12.5482
+[00:09:33.765] MOVE_RIGHT      | Head movement right (20.9px)                       | conf=0.95 | val=20.8530
+[00:09:45.526] STATUS                | Lock RE-ACQUIRED for Kai
+[00:09:45.599] MOVE_LEFT       | Head movement left (22.9px)                        | conf=0.95 | val=22.8810
+[00:09:45.599] FACE_FARTHER    | Face moved farther from camera (scale ratio: 0.83) | conf=0.85 | val=1.1999
+[00:11:06.277] STATUS                | Lock RE-ACQUIRED for Kai
+[00:11:06.385] SMILE           | Smile/laugh detected (mouth height ratio: 9.34)    | conf=0.90 | val=9.3427
+[00:11:06.385] FACE_CLOSER     | Face moved closer to camera (scale ratio: 1.44)    | conf=0.85 | val=1.4432
+[00:11:07.591] SMILE           | Smile/laugh detected (mouth height ratio: 1.11)    | conf=0.75 | val=1.1126
+[00:11:12.196] MOVE_LEFT       | Head movement left (14.4px)                        | conf=0.72 | val=14.3937
+[00:11:30.897] SMILE           | Smile/laugh detected (mouth height ratio: 5.03)    | conf=0.90 | val=5.0253
+[00:11:34.047] SMILE           | Smile/laugh detected (mouth height ratio: 1.37)    | conf=0.90 | val=1.3736
+[00:11:44.513] SMILE           | Smile/laugh detected (mouth height ratio: 2.04)    | conf=0.90 | val=2.0427
+[00:11:48.265] SMILE           | Smile/laugh detected (mouth height ratio: 2.81)    | conf=0.90 | val=2.8072
+[00:11:51.312] SMILE           | Smile/laugh detected (mouth height ratio: 1.47)    | conf=0.90 | val=1.4696
+[00:11:57.477] SMILE           | Smile/laugh detected (mouth height ratio: 1.22)    | conf=0.90 | val=1.2235
+[00:12:00.085] SMILE           | Smile/laugh detected (mouth height ratio: 1.12)    | conf=0.79 | val=1.1192
+[00:12:03.157] SMILE           | Smile/laugh detected (mouth height ratio: 1.19)    | conf=0.90 | val=1.1920
+[00:12:09.032] MOVE_LEFT       | Head movement left (11.4px)                        | conf=0.57 | val=11.4408
+[00:12:11.421] MOVE_LEFT       | Head movement left (10.6px)                        | conf=0.53 | val=10.5822
+[00:13:31.517] STATUS                | Lock RE-ACQUIRED for Kai
+[00:13:31.591] MOVE_LEFT       | Head movement left (25.9px)                        | conf=0.95 | val=25.8580
+[00:13:31.591] FACE_FARTHER    | Face moved farther from camera (scale ratio: 0.67) | conf=0.85 | val=1.4861
+[00:13:32.582] SMILE           | Smile/laugh detected (mouth height ratio: 2.20)    | conf=0.90 | val=2.2018
+[00:13:34.826] SMILE           | Smile/laugh detected (mouth height ratio: 1.26)    | conf=0.90 | val=1.2570
+[00:13:37.241] MOVE_LEFT       | Head movement left (8.3px)                         | conf=0.41 | val=8.2518
+[00:14:14.571] STATUS                | Lock RE-ACQUIRED for Kai
+[00:14:14.625] SMILE           | Smile/laugh detected (mouth height ratio: 7.65)    | conf=0.90 | val=7.6492
+[00:14:14.625] MOVE_LEFT       | Head movement left (129.4px)                       | conf=0.95 | val=129.3970
+[00:14:30.821] MOVE_RIGHT      | Head movement right (8.9px)                        | conf=0.44 | val=8.8841
+[00:14:32.492] SMILE           | Smile/laugh detected (mouth height ratio: 1.39)    | conf=0.90 | val=1.3933
+[00:14:36.969] MOVE_RIGHT      | Head movement right (22.9px)                       | conf=0.95 | val=22.8508
+[00:14:40.733] SMILE           | Smile/laugh detected (mouth height ratio: 4.25)    | conf=0.90 | val=4.2481
+[00:14:42.568] SMILE           | Smile/laugh detected (mouth height ratio: 1.49)    | conf=0.90 | val=1.4851
+[00:14:45.278] SMILE           | Smile/laugh detected (mouth height ratio: 1.15)    | conf=0.90 | val=1.1538
+[00:14:49.994] SMILE           | Smile/laugh detected (mouth height ratio: 1.27)    | conf=0.90 | val=1.2679
+[00:14:49.994] MOVE_LEFT       | Head movement left (11.7px)                        | conf=0.58 | val=11.6743
+[00:15:01.817] SMILE           | Smile/laugh detected (mouth height ratio: 1.17)    | conf=0.90 | val=1.1717
+[00:15:32.321] MOVE_RIGHT      | Head movement right (29.2px)                       | conf=0.95 | val=29.1593
+[00:15:34.302] SMILE           | Smile/laugh detected (mouth height ratio: 1.09)    | conf=0.60 | val=1.0904
+[00:15:36.639] SMILE           | Smile/laugh detected (mouth height ratio: 1.60)    | conf=0.90 | val=1.6002
+[00:15:38.501] SMILE           | Smile/laugh detected (mouth height ratio: 1.18)    | conf=0.90 | val=1.1807
+[00:16:24.026] STATUS                | Lock RE-ACQUIRED for Kai
+[00:16:24.070] SMILE           | Smile/laugh detected (mouth height ratio: 42.54)   | conf=0.90 | val=42.5407
+[00:16:24.070] MOVE_LEFT       | Head movement left (37.8px)                        | conf=0.95 | val=37.7788
+[00:16:36.590] STATUS                | Lock RE-ACQUIRED for Kai
+[00:16:36.681] MOVE_RIGHT      | Head movement right (83.6px)                       | conf=0.95 | val=83.6366
+[00:16:40.202] SMILE           | Smile/laugh detected (mouth height ratio: 26.75)   | conf=0.90 | val=26.7509
+[00:16:40.202] MOVE_LEFT       | Head movement left (10.6px)                        | conf=0.53 | val=10.6180
+[00:16:42.985] SMILE           | Smile/laugh detected (mouth height ratio: 1.69)    | conf=0.90 | val=1.6887
+[00:16:42.985] MOVE_LEFT       | Head movement left (9.2px)                         | conf=0.46 | val=9.2495
+[00:16:45.123] SMILE           | Smile/laugh detected (mouth height ratio: 1.39)    | conf=0.90 | val=1.3948
+[00:16:46.678] SMILE           | Smile/laugh detected (mouth height ratio: 1.33)    | conf=0.90 | val=1.3323
+[00:16:48.451] SMILE           | Smile/laugh detected (mouth height ratio: 1.10)    | conf=0.68 | val=1.1018
+[00:17:18.044] STATUS                | Lock RE-ACQUIRED for Kai
+[00:17:32.614] SMILE           | Smile/laugh detected (mouth height ratio: 1.59)    | conf=0.90 | val=1.5935
+[00:17:32.614] MOVE_RIGHT      | Head movement right (41.1px)                       | conf=0.95 | val=41.1477
+[00:17:32.614] FACE_FARTHER    | Face moved farther from camera (scale ratio: 0.84) | conf=0.85 | val=1.1923
+[00:19:46.823] STATUS                | Lock RE-ACQUIRED for Kai
+[00:19:46.861] MOVE_LEFT       | Head movement left (109.6px)                       | conf=0.95 | val=109.5741
+[00:19:46.861] FACE_CLOSER     | Face moved closer to camera (scale ratio: 1.29)    | conf=0.85 | val=1.2914
+[00:19:47.479] SMILE           | Smile/laugh detected (mouth height ratio: 1.27)    | conf=0.90 | val=1.2674
+
+================================================================================
+Session ended at 2026-06-12 15:06:52.958
+Total actions recorded: 174
+================================================================================

@@ -1,0 +1,20 @@
+================================================================================
+Face Locking Session History
+================================================================================
+Face Name: LUCKY
+Session Start: 2026-06-12 19:41:13.563
+File: lucky_history_1781286073563.txt
+================================================================================
+Format: [HH:MM:SS.mmm] ACTION_TYPE | description | confidence | value
+================================================================================
+
+[00:00:00.002] STATUS                | Target face selected: lucky
+[00:00:05.420] STATUS                | Lock ACQUIRED for lucky (confidence=0.680)
+[00:01:16.389] STATUS                | Lock RE-ACQUIRED for lucky
+[00:01:16.442] SMILE           | Smile/laugh detected (mouth height ratio: 2.11)    | conf=0.90 | val=2.1148
+[00:01:16.442] MOVE_LEFT       | Head movement left (46.0px)                        | conf=0.95 | val=45.9853
+
+================================================================================
+Session ended at 2026-06-12 19:42:35.511
+Total actions recorded: 2
+================================================================================

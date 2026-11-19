@@ -1,0 +1,24 @@
+================================================================================
+Face Locking Session History
+================================================================================
+Face Name: KAGABO
+Session Start: 2026-06-14 12:26:28.172
+File: kagabo_history_1781432788172.txt
+================================================================================
+Format: [HH:MM:SS.mmm] ACTION_TYPE | description | confidence | value
+================================================================================
+
+[00:00:00.002] STATUS                | Target face selected: kagabo
+[00:00:01.926] STATUS                | Lock ACQUIRED for kagabo (confidence=0.725)
+[00:00:26.872] SMILE           | Smile/laugh detected (mouth height ratio: 1.64)    | conf=0.90 | val=1.6440
+[00:00:26.872] MOVE_RIGHT      | Head movement right (59.4px)                       | conf=0.95 | val=59.4130
+[00:00:28.676] SMILE           | Smile/laugh detected (mouth height ratio: 1.26)    | conf=0.90 | val=1.2556
+[00:00:47.227] MOVE_RIGHT      | Head movement right (20.0px)                       | conf=0.95 | val=19.9661
+[00:00:47.576] MOVE_RIGHT      | Head movement right (8.1px)                        | conf=0.41 | val=8.1036
+[00:00:49.495] SMILE           | Smile/laugh detected (mouth height ratio: 1.25)    | conf=0.90 | val=1.2494
+[00:00:49.495] MOVE_RIGHT      | Head movement right (46.7px)                       | conf=0.95 | val=46.6565
+
+================================================================================
+Session ended at 2026-06-14 12:27:39.454
+Total actions recorded: 7
+================================================================================

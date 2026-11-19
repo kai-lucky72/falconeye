@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.python-version
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Logs & runtime artifacts
+logs/
+*.log
+
+# Large model files (exceed GitHub's 100 MB limit — download separately)
+models/embedder_arcface.onnx
+buffalo_l/1k3d68.onnx
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+config.bat
+node_modules

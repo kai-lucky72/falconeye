@@ -1,0 +1,24 @@
+================================================================================
+Face Locking Session History
+================================================================================
+Face Name: ALPHONSE
+Session Start: 2026-06-14 12:25:20.972
+File: alphonse_history_1781432720972.txt
+================================================================================
+Format: [HH:MM:SS.mmm] ACTION_TYPE | description | confidence | value
+================================================================================
+
+[00:00:00.002] STATUS                | Target face selected: alphonse
+[00:00:16.343] STATUS                | Lock ACQUIRED for alphonse (confidence=0.702)
+[00:00:20.192] MOVE_LEFT       | Head movement left (150.3px)                       | conf=0.95 | val=150.3284
+[00:00:20.743] MOVE_LEFT       | Head movement left (9.6px)                         | conf=0.48 | val=9.5662
+[00:00:41.504] MOVE_LEFT       | Head movement left (15.7px)                        | conf=0.79 | val=15.7444
+[00:00:41.504] FACE_CLOSER     | Face moved closer to camera (scale ratio: 1.17)    | conf=0.85 | val=1.1661
+[00:00:45.877] STATUS                | Lock RE-ACQUIRED for alphonse
+[00:00:45.965] MOVE_RIGHT      | Head movement right (75.6px)                       | conf=0.95 | val=75.5979
+[00:00:45.965] FACE_CLOSER     | Face moved closer to camera (scale ratio: 1.18)    | conf=0.85 | val=1.1806
+
+================================================================================
+Session ended at 2026-06-14 12:26:17.514
+Total actions recorded: 6
+================================================================================

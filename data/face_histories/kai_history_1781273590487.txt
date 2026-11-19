@@ -1,0 +1,21 @@
+================================================================================
+Face Locking Session History
+================================================================================
+Face Name: KAI
+Session Start: 2026-06-12 16:13:10.487
+File: kai_history_1781273590487.txt
+================================================================================
+Format: [HH:MM:SS.mmm] ACTION_TYPE | description | confidence | value
+================================================================================
+
+[00:00:00.002] STATUS                | Target face selected: Kai
+[00:00:01.414] STATUS                | Lock ACQUIRED for Kai (confidence=0.574)
+[00:00:02.378] MOVE_RIGHT      | Head movement right (24.0px)                       | conf=0.95 | val=24.0140
+[00:00:03.297] MOVE_RIGHT      | Head movement right (23.9px)                       | conf=0.95 | val=23.9287
+[00:00:04.911] MOVE_RIGHT      | Head movement right (10.3px)                       | conf=0.52 | val=10.3195
+[00:00:07.857] SMILE           | Smile/laugh detected (mouth height ratio: 1.42)    | conf=0.90 | val=1.4174
+
+================================================================================
+Session ended at 2026-06-12 16:13:27.863
+Total actions recorded: 4
+================================================================================

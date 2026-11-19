@@ -1,0 +1,83 @@
+================================================================================
+Face Locking Session History
+================================================================================
+Face Name: KAGABO
+Session Start: 2026-06-14 12:14:58.660
+File: kagabo_history_1781432098660.txt
+================================================================================
+Format: [HH:MM:SS.mmm] ACTION_TYPE | description | confidence | value
+================================================================================
+
+[00:00:00.008] STATUS                | Target face selected: kagabo
+[00:00:01.624] STATUS                | Lock ACQUIRED for kagabo (confidence=0.742)
+[00:00:05.313] MOVE_RIGHT      | Head movement right (40.5px)                       | conf=0.95 | val=40.5207
+[00:00:05.313] FACE_FARTHER    | Face moved farther from camera (scale ratio: 0.75) | conf=0.85 | val=1.3297
+[00:00:11.970] MOVE_RIGHT      | Head movement right (23.4px)                       | conf=0.95 | val=23.4315
+[00:00:13.285] MOVE_LEFT       | Head movement left (9.0px)                         | conf=0.45 | val=9.0275
+[00:00:14.200] MOVE_LEFT       | Head movement left (22.0px)                        | conf=0.95 | val=22.0241
+[00:00:15.848] SMILE           | Smile/laugh detected (mouth height ratio: 1.20)    | conf=0.90 | val=1.2036
+[00:00:15.848] MOVE_LEFT       | Head movement left (10.6px)                        | conf=0.53 | val=10.5945
+[00:00:18.900] MOVE_LEFT       | Head movement left (125.0px)                       | conf=0.95 | val=124.9654
+[00:00:20.213] SMILE           | Smile/laugh detected (mouth height ratio: 2.10)    | conf=0.90 | val=2.0964
+[00:00:20.622] SMILE           | Smile/laugh detected (mouth height ratio: 1.69)    | conf=0.90 | val=1.6896
+[00:00:21.040] SMILE           | Smile/laugh detected (mouth height ratio: 1.12)    | conf=0.80 | val=1.1206
+[00:00:21.432] SMILE           | Smile/laugh detected (mouth height ratio: 1.08)    | conf=0.54 | val=1.0805
+[00:00:25.287] SMILE           | Smile/laugh detected (mouth height ratio: 2.80)    | conf=0.90 | val=2.7970
+[00:00:25.287] MOVE_RIGHT      | Head movement right (106.0px)                      | conf=0.95 | val=106.0448
+[00:00:32.943] MOVE_RIGHT      | Head movement right (10.7px)                       | conf=0.54 | val=10.7454
+[00:00:41.351] STATUS                | Lock RE-ACQUIRED for kagabo
+[00:00:41.607] MOVE_RIGHT      | Head movement right (35.3px)                       | conf=0.95 | val=35.2603
+[00:00:43.094] SMILE           | Smile/laugh detected (mouth height ratio: 2.41)    | conf=0.90 | val=2.4100
+[00:00:43.094] MOVE_LEFT       | Head movement left (32.9px)                        | conf=0.95 | val=32.8988
+[00:00:43.521] SMILE           | Smile/laugh detected (mouth height ratio: 1.14)    | conf=0.90 | val=1.1433
+[00:00:43.521] MOVE_LEFT       | Head movement left (8.1px)                         | conf=0.41 | val=8.1292
+[00:00:43.978] SMILE           | Smile/laugh detected (mouth height ratio: 1.11)    | conf=0.75 | val=1.1118
+[00:00:44.459] SMILE           | Smile/laugh detected (mouth height ratio: 1.17)    | conf=0.90 | val=1.1707
+[00:00:44.873] SMILE           | Smile/laugh detected (mouth height ratio: 1.11)    | conf=0.74 | val=1.1115
+[00:01:01.055] SMILE           | Smile/laugh detected (mouth height ratio: 1.59)    | conf=0.90 | val=1.5946
+[00:01:01.055] MOVE_LEFT       | Head movement left (43.2px)                        | conf=0.95 | val=43.1765
+[00:01:03.029] MOVE_RIGHT      | Head movement right (42.3px)                       | conf=0.95 | val=42.3329
+[00:01:04.335] SMILE           | Smile/laugh detected (mouth height ratio: 1.11)    | conf=0.74 | val=1.1112
+[00:01:04.335] MOVE_LEFT       | Head movement left (14.4px)                        | conf=0.72 | val=14.3840
+[00:01:11.723] SMILE           | Smile/laugh detected (mouth height ratio: 1.22)    | conf=0.90 | val=1.2171
+[00:01:11.723] MOVE_LEFT       | Head movement left (22.8px)                        | conf=0.95 | val=22.7637
+[00:01:12.324] MOVE_LEFT       | Head movement left (9.9px)                         | conf=0.49 | val=9.8676
+[00:01:13.879] SMILE           | Smile/laugh detected (mouth height ratio: 1.11)    | conf=0.74 | val=1.1111
+[00:01:13.879] MOVE_LEFT       | Head movement left (26.6px)                        | conf=0.95 | val=26.6004
+[00:01:40.545] MOVE_RIGHT      | Head movement right (24.3px)                       | conf=0.95 | val=24.2537
+[00:01:43.373] SMILE           | Smile/laugh detected (mouth height ratio: 1.09)    | conf=0.63 | val=1.0942
+[00:01:44.562] SMILE           | Smile/laugh detected (mouth height ratio: 1.10)    | conf=0.64 | val=1.0956
+[00:01:47.876] SMILE           | Smile/laugh detected (mouth height ratio: 1.13)    | conf=0.88 | val=1.1317
+[00:01:47.876] MOVE_LEFT       | Head movement left (11.6px)                        | conf=0.58 | val=11.5958
+[00:01:52.349] MOVE_LEFT       | Head movement left (16.9px)                        | conf=0.84 | val=16.8845
+[00:02:37.856] STATUS                | Lock RE-ACQUIRED for kagabo
+[00:02:37.888] MOVE_RIGHT      | Head movement right (300.1px)                      | conf=0.95 | val=300.1067
+[00:02:37.888] FACE_FARTHER    | Face moved farther from camera (scale ratio: 0.73) | conf=0.85 | val=1.3612
+[00:02:51.129] MOVE_LEFT       | Head movement left (176.9px)                       | conf=0.95 | val=176.9341
+[00:02:54.952] STATUS                | Lock RELEASED by user
+[00:02:55.160] STATUS                | Lock ACQUIRED for kagabo (confidence=0.836)
+[00:02:55.195] SMILE           | Smile/laugh detected (mouth height ratio: 1.17)    | conf=0.90 | val=1.1730
+[00:02:58.247] STATUS                | Lock RELEASED by user
+[00:02:58.466] STATUS                | Lock ACQUIRED for kagabo (confidence=0.783)
+[00:03:02.360] SMILE           | Smile/laugh detected (mouth height ratio: 1.11)    | conf=0.72 | val=1.1083
+[00:03:02.466] STATUS                | Lock RELEASED by user
+[00:03:02.711] STATUS                | Lock ACQUIRED for kagabo (confidence=0.776)
+[00:03:02.714] STATUS                | Lock RELEASED by user
+[00:03:02.937] STATUS                | Lock ACQUIRED for kagabo (confidence=0.770)
+[00:03:02.940] STATUS                | Lock RELEASED by user
+[00:03:03.168] STATUS                | Lock ACQUIRED for kagabo (confidence=0.770)
+[00:03:03.170] STATUS                | Lock RELEASED by user
+[00:03:03.392] STATUS                | Lock ACQUIRED for kagabo (confidence=0.780)
+[00:03:03.439] SMILE           | Smile/laugh detected (mouth height ratio: 1.16)    | conf=0.90 | val=1.1584
+[00:03:18.030] SMILE           | Smile/laugh detected (mouth height ratio: 2.28)    | conf=0.90 | val=2.2765
+[00:03:18.030] MOVE_LEFT       | Head movement left (18.7px)                        | conf=0.93 | val=18.6728
+[00:03:18.030] FACE_CLOSER     | Face moved closer to camera (scale ratio: 1.16)    | conf=0.85 | val=1.1564
+[00:03:20.774] SMILE           | Smile/laugh detected (mouth height ratio: 1.08)    | conf=0.54 | val=1.0810
+[00:03:34.365] MOVE_LEFT       | Head movement left (9.2px)                         | conf=0.46 | val=9.1613
+[00:03:36.197] MOVE_RIGHT      | Head movement right (18.8px)                       | conf=0.94 | val=18.7663
+[00:03:39.506] MOVE_LEFT       | Head movement left (16.6px)                        | conf=0.83 | val=16.5735
+
+================================================================================
+Session ended at 2026-06-14 12:21:09.118
+Total actions recorded: 52
+================================================================================
